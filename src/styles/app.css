@@ -1,0 +1,165 @@
+/* Extra rules that the original site injects at runtime (module CSS / third-party). */
+
+/* ---- number-slot counter (index-module_*) ---- */
+.index-module_slot_wrap__ZT-DX {
+  display: inline-block;
+  white-space: nowrap;
+}
+.index-module_slot__DpPgW {
+  display: inline-block;
+  overflow: hidden;
+  text-align: center;
+  vertical-align: middle;
+  will-change: transform;
+}
+.index-module_separator__7GhtE {
+  display: inline-block;
+  vertical-align: middle;
+  text-align: center;
+}
+.index-module_numbers__sqlqm {
+  display: block;
+}
+.index-module_num__j6XH3 {
+  display: block;
+}
+.index-module_top_dummy_list__veRmf {
+  position: absolute;
+  top: 0;
+  transform: translateY(-100%);
+}
+[aria-hidden='true'] {
+  user-select: none;
+}
+
+/* ---- Spline canvas host ---- */
+.spline-host canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ---- SplitText line masks align with the site's heading masks ---- */
+.split-child,
+.split-parent {
+  will-change: transform;
+}
+.mask-text-h1 > .split-parent,
+.split-parent {
+  overflow: hidden;
+}
+
+/* ---- cookie consent panel (ported with the site's altcm-* utility set) ---- */
+.altcm-fixed {
+  position: fixed;
+}
+.altcm-absolute {
+  position: absolute;
+}
+.altcm-inset-0 {
+  inset: 0;
+}
+.altcm-inset-x-5 {
+  left: 1.25rem;
+  right: 1.25rem;
+}
+.altcm-inset-y-0 {
+  top: 0;
+  bottom: 0;
+}
+.altcm-bottom-5 {
+  bottom: 1.25rem;
+}
+.altcm-bottom-7 {
+  bottom: 1.75rem;
+}
+.altcm-right-7 {
+  right: 1.75rem;
+}
+.altcm-right-0 {
+  right: 0;
+}
+.altcm-size-full {
+  width: 100%;
+  height: 100%;
+}
+.altcm-w-1\/2 {
+  width: 50%;
+}
+.altcm-w-3\/4 {
+  width: 75%;
+}
+.altcm-z-50 {
+  z-index: 50;
+}
+.altcm-flex {
+  display: flex;
+}
+.altcm-items-center {
+  align-items: center;
+}
+.altcm-justify-between {
+  justify-content: space-between;
+}
+.altcm-justify-center {
+  justify-content: center;
+}
+.altcm-p-5 {
+  padding: 1.25rem;
+}
+.altcm-p-10 {
+  padding: 2.5rem;
+}
+.altcm-pb-32 {
+  padding-bottom: 8rem;
+}
+.altcm-mb-1 {
+  margin-bottom: 0.25rem;
+}
+.altcm-mb-5 {
+  margin-bottom: 1.25rem;
+}
+.altcm-mb-10 {
+  margin-bottom: 2.5rem;
+}
+.altcm-mb-10:last-child {
+  margin-bottom: 0;
+}
+.altcm-mt-4 {
+  margin-top: 1rem;
+}
+.altcm-mt-5 {
+  margin-top: 1.25rem;
+}
+.altcm-mr-3 {
+  margin-right: 0.75rem;
+}
+.altcm-mr-4 {
+  margin-right: 1rem;
+}
+.altcm-overflow-y-scroll {
+  overflow-y: scroll;
+}
+.altcm-transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.altcm-duration-500 {
+  transition-duration: 500ms;
+}
+.altcm-opacity-0 {
+  opacity: 0;
+}
+.altcm-translate-x-full {
+  --tw-translate-x: 100%;
+  transform: translateX(100%);
+}
+.altcm-max-w-\[400px\] {
+  max-width: 400px;
+}
+.altcm-max-w-\[500px\] {
+  max-width: 500px;
+}
+.altcm-shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
